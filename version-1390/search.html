@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>搜索影片 - 国产电影电视剧大全 - 免费高清在线观看平台-影视资源库</title>
+  <meta name="description" content="在国产影视资源库中搜索电影、电视剧、地区、年份、类型和标签。">
+  <meta name="keywords" content="国产电影电视剧大全 - 免费高清在线观看平台-影视资源库,国产,视频,免费,在线观看,高清,影视大全">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="搜索影片 - 国产电影电视剧大全 - 免费高清在线观看平台-影视资源库">
+  <meta property="og:description" content="在国产影视资源库中搜索电影、电视剧、地区、年份、类型和标签。">
+  <meta property="og:site_name" content="国产影视资源库">
+  <link rel="stylesheet" href="./assets/original-index.css">
+  <link rel="stylesheet" href="./assets/site.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="./index.html" aria-label="国产影视资源库">
+      <span class="brand-icon">▶</span>
+      <span class="brand-text">
+        <strong>国产影视资源库</strong>
+        <small>免费高清 · 热门推荐 · 口碑佳作</small>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="主导航">
+        <a class="nav-link" href="./index.html">首页</a>
+        <a class="nav-link" href="./categories.html">分类</a>
+        <a class="nav-link" href="./ranking.html">排行榜</a>
+        <a class="nav-link is-active" href="./search.html">搜索</a>
+    </nav>
+    <form class="header-search" action="./search.html" method="get">
+      <label class="visually-hidden" for="header-search-input-search">搜索影片</label>
+      <input id="header-search-input-search" name="q" type="search" placeholder="搜索影片、地区、标签...">
+      <button type="submit">搜索</button>
+    </form>
+    <button class="mobile-menu-button" type="button" aria-label="打开导航" data-menu-toggle>
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+  <div class="mobile-panel" data-mobile-panel>
+    <div class="container mobile-panel-inner">
+      <a href="./index.html">首页</a>
+      <a href="./categories.html">分类总览</a>
+      <a href="./ranking.html">排行榜</a>
+      <a href="./search.html">搜索影片</a>
+        <a href="./category/hot-picks.html">热门精选</a>
+        <a href="./category/hd-theater.html">高清剧场</a>
+        <a href="./category/recommended.html">佳片推荐</a>
+        <a href="./category/word-of-mouth.html">口碑片库</a>
+        <a href="./category/new-releases.html">新片速递</a>
+        <a href="./category/classic-library.html">经典收藏</a>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="sub-hero search-hero">
+    <div class="container">
+      <p>Search</p>
+      <h1>搜索影片</h1>
+      <span>输入片名、地区、标签或年份，快速定位全站 2000 部影视内容。</span>
+    </div>
+  </section>
+  <section class="container content-section search-section">
+    <form class="search-page-form" action="search.html" method="get" data-search-form>
+      <label class="visually-hidden" for="search-page-input">搜索关键词</label>
+      <input id="search-page-input" type="search" name="q" placeholder="例如：剧情、悬疑、国产、2025..." data-search-input>
+      <button type="submit">搜索</button>
+    </form>
+    <div class="search-tools">
+      <select data-search-category>
+        <option value="all">全部分类</option>
+        <option value="hot-picks">热门精选</option><option value="hd-theater">高清剧场</option><option value="recommended">佳片推荐</option><option value="word-of-mouth">口碑片库</option><option value="new-releases">新片速递</option><option value="classic-library">经典收藏</option>
+      </select>
+      <select data-search-type>
+        <option value="all">全部类型</option>
+        <option value="电影">电影</option>
+        <option value="剧集">剧集</option>
+        <option value="影视">影视</option>
+      </select>
+    </div>
+    <div class="result-count" data-search-count>请输入关键词或直接浏览全部结果。</div>
+    <div class="movie-grid compact-grid" data-search-results></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand footer-brand" href="./index.html">
+        <span class="brand-icon">▶</span>
+        <span class="brand-text">
+          <strong>国产影视资源库</strong>
+          <small>免费高清 · 热门推荐 · 口碑佳作</small>
+        </span>
+      </a>
+      <p>国产电影电视剧大全平台，提供免费高清在线观看服务，资源涵盖最新上映影片及经典热播剧集，片库持续扩充，播放流畅，观影便捷。</p>
+    </div>
+    <div>
+      <h2>快速导航</h2>
+      <a href="./index.html">首页</a>
+      <a href="./categories.html">分类总览</a>
+      <a href="./ranking.html">排行榜</a>
+      <a href="./search.html">搜索影片</a>
+    </div>
+    <div>
+      <h2>分类入口</h2>
+          <a href="./category/hot-picks.html">热门精选</a>
+          <a href="./category/hd-theater.html">高清剧场</a>
+          <a href="./category/recommended.html">佳片推荐</a>
+          <a href="./category/word-of-mouth.html">口碑片库</a>
+          <a href="./category/new-releases.html">新片速递</a>
+          <a href="./category/classic-library.html">经典收藏</a>
+    </div>
+  </div>
+</footer>
+
+<script src="./assets/site-data.js"></script>
+<script type="module" src="./assets/site.js"></script>
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?95df08bc498ee0333203841fd6fee1eb";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</body>
+</html>
